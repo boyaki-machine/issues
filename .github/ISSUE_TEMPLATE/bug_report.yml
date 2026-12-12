@@ -1,0 +1,89 @@
+name: 🐛 不具合の報告 (iPhone App Bug Report)
+description: iPhone向けアプリの不具合やクラッシュを報告します
+title: "[Bug]: "
+labels:
+  - "bug"
+body:
+  - type: dropdown
+    id: app-name
+    attributes:
+      label: 対象アプリ
+      description: 不具合が発生したアプリを選択してください
+      options:
+        - NoiseSeeker
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: アプリのバージョン
+      description: 設定画面やストア表記のバージョンを入力してください
+      placeholder: 例: 1.0.0 (Build 10)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os-version
+    attributes:
+      label: iOS バージョン
+      description: お使いの iOS バージョンを選択してください
+      options:
+        - iOS 26.x（最新系）
+        - iOS 18.x
+        - iOS 17.x
+        - iOS 16.x 以前
+        - その他 / 不明
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device-model
+    attributes:
+      label: iPhone 機種名
+      description: 不具合が発生した端末を選択してください
+      options:
+        - iPhone 18 Pro / 18 Pro Max
+        - iPhone Duo
+        - iPhone 17 / 17e / Air
+        - iPhone 17 Pro / 17 Pro Max
+        - iPhone 16 / 16e / 16 Plus
+        - iPhone 16 Pro / 16 Pro Max
+        - iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max
+        - iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max
+        - iPhone 13 / 13 mini / 13 Pro / 13 Pro Max
+        - iPhone SE（第3世代 / 第2世代）
+        - その他 / 不明
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: 再現手順
+      description: 問題が発生するまでの操作手順を順にご記入ください
+      placeholder: |
+        1. アプリを起動する
+        2. ○○画面を開く
+        3. △△をタップすると落ちる
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: 期待される動作と実際の動作
+      description: 本来どうなるべきかと、実際にどうなったかをお書きください
+      placeholder: |
+        - 期待される動作: ○○が表示される
+        - 実際の動作: 画面が固まる / エラーが出る
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: スクリーンショット・補足情報
+      description: 画面のスクリーンショット（ドラッグ＆ドロップで添付可能）やエラーメッセージがあれば貼ってください
+    validations:
+      required: false
