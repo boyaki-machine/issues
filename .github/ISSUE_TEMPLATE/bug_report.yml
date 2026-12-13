@@ -29,10 +29,8 @@ body:
       label: iOS バージョン
       description: お使いの iOS バージョンを選択してください
       options:
-        - iOS 26.x（最新系）
-        - iOS 18.x
-        - iOS 17.x
-        - iOS 16.x 以前
+        - iOS 27.x
+        - iOS 26.x 以前
         - その他 / 不明
     validations:
       required: true
