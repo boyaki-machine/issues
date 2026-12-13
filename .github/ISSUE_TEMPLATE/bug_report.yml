@@ -15,13 +15,13 @@ body:
       required: true
 
   - type: input
-      id: app-version
-      attributes:
-        label: アプリのバージョン
-        description: 設定画面やストア表記のバージョンを入力してください
-        placeholder: "例: 1.0.0 (Build 10)"
-      validations:
-        required: true
+    id: app-version
+    attributes:
+      label: アプリのバージョン
+      description: 設定の一番下「このアプリについて」のバージョンを入力してください
+      placeholder: "例: 0.18.68"
+    validations:
+      required: true
       
   - type: dropdown
     id: os-version
