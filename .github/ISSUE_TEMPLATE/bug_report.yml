@@ -1,5 +1,5 @@
-name: 🐛 不具合の報告 (iPhone App Bug Report)
-description: iPhone向けアプリの不具合やクラッシュを報告します
+name: 🐛 NoiseSeeker の不具合の報告 (NoiseSeeker Bug Report)
+description: NoiseSeeker の不具合やクラッシュを報告します
 title: "[Bug]: "
 labels:
   - "bug"
