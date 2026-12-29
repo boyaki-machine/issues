@@ -1,0 +1,100 @@
+name: 🐛 InSystem Bug Report (English)
+description: Report a bug or crash in InSystem
+title: "[InSystem]: "
+labels:
+  - "bug"
+  - "InSystem"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please write in Japanese if you can.** The developer speaks Japanese and reads English with translation tools. Machine-translated Japanese is welcome.
+
+        If Japanese is difficult, please use short, simple English sentences. A reply may take time, and may not always be possible.
+
+        What you post here is public. Please do not include personal information.
+
+  - type: dropdown
+    id: app-name
+    attributes:
+      label: App（対象アプリ）
+      description: Select the app that has the problem
+      options:
+        - InSystem
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: App version（アプリのバージョン）
+      description: Shown in the app under Menu → Settings → About this app (at the bottom) → Version
+      placeholder: "e.g. v0.18.130"
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: os-version
+    attributes:
+      label: iOS / iPadOS version（iOS / iPadOS バージョン）
+      description: Select the iOS / iPadOS version you are using
+      options:
+        - iOS / iPadOS 27.x
+        - Other / not sure（その他 / 不明）
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device-model
+    attributes:
+      label: Device model（機種名）
+      description: Select the device that has the problem
+      options:
+        - iPhone 18 Pro / 18 Pro Max
+        - iPhone Duo
+        - iPhone 17 / 17e / Air
+        - iPhone 17 Pro / 17 Pro Max
+        - iPhone 16 / 16e / 16 Plus
+        - iPhone 16 Pro / 16 Pro Max
+        - iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max
+        - iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max
+        - iPhone 13 / 13 mini / 13 Pro / 13 Pro Max
+        - iPhone SE (3rd / 2nd generation)
+        - iPad Pro
+        - iPad Air
+        - iPad / iPad mini
+        - Other / not sure（その他 / 不明）
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce（再現手順）
+      description: List what you did, in order, until the problem happened
+      placeholder: |
+        1. Open the app
+        2. Open the ... screen
+        3. Tap ... and the app crashes
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: What you expected and what happened（期待される動作と実際の動作）
+      description: Describe what should have happened and what happened instead
+      placeholder: |
+        - Expected: ... is shown
+        - What happened: the screen freezes / an error appears
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Screenshots and other details（スクリーンショット・補足情報）
+      description: Add screenshots (you can drag and drop them) or error messages if you have any
+    validations:
+      required: false

@@ -1,6 +1,7 @@
 # InSystem Privacy Policy
 
-Effective date: December 29, 2026
+Effective date: December 29, 2026  
+Last changed: December 29, 2026 (added display settings to section 4)
 
 [日本語](PRIVACY.md)
 
@@ -32,6 +33,7 @@ The app stores the following information on your device. It is not sent to the d
 
 - Whether you have finished the introduction and the tutorial
 - The city you chose
+- Your display settings (units for speed and distance)
 - Your date of birth and time of birth, only if you enter them. They are used only to calculate how far you have traveled through the galaxy since you were born.
 - An operation log, used to investigate problems. It contains the date and time the app was started, the state of the camera and sensors, the compass error, the brightness of the surroundings, the device's thermal state, and so on. It does not contain camera images, the coordinates of your current location, or the direction the device is facing.
 
