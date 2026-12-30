@@ -1,11 +1,12 @@
 # InSystem Privacy Policy
 
 Effective date: December 29, 2026  
-Last changed: December 29, 2026 (added display settings to section 4)
+Changed: December 29, 2026 (added display settings to section 4)  
+Last changed: December 30, 2026 (changed the supported device to iPhone, removed the operation log from section 4, added external pages to section 5)
 
 [日本語](PRIVACY.md)
 
-InSystem ("the app") is an iPhone and iPad app provided by boyaki-machine. This page explains how the app handles your information.
+InSystem ("the app") is an iPhone app provided by boyaki-machine. This page explains how the app handles your information.
 
 ## 1. Information we collect
 
@@ -35,13 +36,16 @@ The app stores the following information on your device. It is not sent to the d
 - The city you chose
 - Your display settings (units for speed and distance)
 - Your date of birth and time of birth, only if you enter them. They are used only to calculate how far you have traveled through the galaxy since you were born.
-- An operation log, used to investigate problems. It contains the date and time the app was started, the state of the camera and sensors, the compass error, the brightness of the surroundings, the device's thermal state, and so on. It does not contain camera images, the coordinates of your current location, or the direction the device is facing.
 
 Your date and time of birth are not included in device backups. If you have backups turned on (including iCloud Backup), the other information is included in your backups like other data on your device. Deleting the app removes this information from your device.
 
 ## 5. Links to external pages
 
-The app contains links to this page and to the page for reporting problems, both on GitHub. They open in your browser. Information on those pages is handled under GitHub's privacy policy.
+The app contains links to the following pages. They open in your browser. Information on those pages is handled under each site's privacy policy.
+
+- This page and the page for reporting problems (GitHub)
+- A map of the Moon's surface (NASA)
+- Pages of research papers related to the guide (arXiv)
 
 ## 6. Information the developer receives through Apple
 
